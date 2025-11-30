@@ -605,8 +605,8 @@ function drawGame() {
 
         // 蛇头添加眼睛
         if (index === 0) {
-            ctx.fillStyle = 'white';
-            const eyeSize = 3;
+            const eyeWhiteSize = 4.5; // 眼白大小
+            const eyePupilSize = 2.5; // 瞳孔大小
             let eye1X, eye1Y, eye2X, eye2Y;
 
             // 根据方向调整眼睛位置
@@ -637,10 +637,25 @@ function drawGame() {
                     break;
             }
 
-            // 绘制眼睛
+            // 绘制眼白
+            ctx.fillStyle = 'white';
             ctx.beginPath();
-            ctx.arc(eye1X, eye1Y, eyeSize, 0, Math.PI * 2);
-            ctx.arc(eye2X, eye2Y, eyeSize, 0, Math.PI * 2);
+            ctx.arc(eye1X, eye1Y, eyeWhiteSize, 0, Math.PI * 2);
+            ctx.arc(eye2X, eye2Y, eyeWhiteSize, 0, Math.PI * 2);
+            ctx.fill();
+
+            // 绘制瞳孔
+            ctx.fillStyle = 'black';
+            ctx.beginPath();
+            ctx.arc(eye1X, eye1Y, eyePupilSize, 0, Math.PI * 2);
+            ctx.arc(eye2X, eye2Y, eyePupilSize, 0, Math.PI * 2);
+            ctx.fill();
+
+            // 绘制高光（让眼睛更有神）
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
+            ctx.beginPath();
+            ctx.arc(eye1X + 1, eye1Y - 1, 1.5, 0, Math.PI * 2);
+            ctx.arc(eye2X + 1, eye2Y - 1, 1.5, 0, Math.PI * 2);
             ctx.fill();
         }
     });

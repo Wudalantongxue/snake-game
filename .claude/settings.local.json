@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nv4.5.0 - 蓝紫配色 + 大眼睛版本\n\n🎨 配色改进：\n- 主题从绿色改为蓝紫渐变（#007AFF → #5856D6）\n- 蛇身从头到尾蓝紫渐变过渡\n- Logo和按钮统一为蓝紫配色\n\n👀 视觉增强：\n- 蛇眼睛从3px增大到4.5px（眼白）+ 2.5px（瞳孔）\n- 添加眼睛高光效果，更有神\n- Logo图标同步更新大眼睛设计\n\n✨ 特效系统（完整）：\n- 粒子爆炸（蓝紫/金色）\n- 飘浮分数（蓝色/金色）\n- 连击系统（紫色文字）\n- 食物呼吸光晕\n- 边框警告脉冲\n\n⚡ 游戏平衡：\n- 目标分数：250 + (level-1) × 180\n- 每关时间：45秒\n- 前10关速度递增，第10关后保持80ms\n\n📁 新增文件：\n- VERSION_HISTORY.md - 完整版本历史\n- CURRENT_VERSION.txt - 版本标记文件\n\n🎮 Generated with Claude Code\nEOF\n)\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
